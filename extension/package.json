@@ -1,0 +1,16 @@
+{
+  "name": "livesub-local-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LiveSub Local — Chrome/Edge MV3 Auto-Pilot Extension",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2"
+  }
+}

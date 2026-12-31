@@ -1,0 +1,77 @@
+{
+  "vram_base_mb": 3816,
+  "vram_loaded_mb": 8039,
+  "vram_total_mb": 8188,
+  "vram_delta_mb": 4223,
+  "cases": [
+    {
+      "input": "hóng biến",
+      "lang_pair": "vi->zh",
+      "mode": "chat",
+      "include_variants": true,
+      "primary": "吃瓜",
+      "variants": [
+        {
+          "text": "吃瓜",
+          "note": "tự nhiên nhất"
+        },
+        {
+          "text": "看熱鬧",
+          "note": "更強調觀看的動作而非參與"
+        },
+        {
+          "text": "當個旁觀者",
+          "note": "帶有中立立場的語意"
+        }
+      ],
+      "latency_ms": 4644
+    },
+    {
+      "input": "#trí tuệ nhân tạo",
+      "lang_pair": "vi->zh",
+      "mode": "hashtag",
+      "include_variants": false,
+      "primary": "#人工智能",
+      "variants": [
+        {
+          "text": "#人工智能",
+          "note": "chính"
+        }
+      ],
+      "latency_ms": 173
+    },
+    {
+      "input": "hướng dẫn vẽ nhân vật anime",
+      "lang_pair": "vi->zh",
+      "mode": "search",
+      "include_variants": false,
+      "primary": "动漫人物绘画指南",
+      "variants": [
+        {
+          "text": "动漫人物绘画指南",
+          "note": "chính"
+        }
+      ],
+      "latency_ms": 257
+    },
+    {
+      "input": "mày bị điên à, đồ ngốc",
+      "lang_pair": "vi->en",
+      "mode": "chat",
+      "include_variants": false,
+      "primary": "You're crazy, you're so stupid!",
+      "variants": [
+        {
+          "text": "You're crazy, you're so stupid!",
+          "note": "chính"
+        }
+      ],
+      "latency_ms": 572
+    }
+  ],
+  "forward_sample": {
+    "input": "你这个笨蛋，别跟我装蒜！",
+    "output": "Ngươi cái kẻ ngốc này, chớ giả vờ hiểu biết với ta!",
+    "latency_ms": 1006
+  }
+}

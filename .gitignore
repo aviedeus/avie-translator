@@ -1,0 +1,26 @@
+# Local AI models & binaries (download via scripts/setup.ps1)
+models/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/config_state.json
+
+# Node / Electron / Extension builds
+node_modules/
+desktop/dist/
+desktop/dist-electron/
+desktop/release/
+extension/dist/
+
+# Machine-specific shortcuts & backups
+*.lnk
+scripts/pagingfiles-backup*.txt
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,40 @@
+{
+  "name": "livesub-local-desktop",
+  "productName": "LiveSub Local",
+  "version": "1.0.0",
+  "author": "LiveSub Local",
+  "private": true,
+  "description": "LiveSub Local — Zero-Friction Offline Video, Audio, Manga & Web Translator",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.electron.json && tsc --noEmit -p tsconfig.autopilot.json",
+    "build:autopilot": "node scripts/build-autopilot.mjs",
+    "build:renderer": "vite build",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build": "npm run build:autopilot && npm run build:renderer && npm run build:electron",
+    "package:win": "npm run build && electron-packager . \"LiveSub Local\" --platform=win32 --arch=x64 --out=release --overwrite --icon=assets/icon.ico --extra-resource=dist-electron/webview-preload.js --app-version=1.0.0 --electron-version=33.4.11 --ignore=\"^/(src|scripts|release|tsconfig.*|vite\\.config.*|tailwind.*|postcss\\.config.*)\"",
+    "dev": "vite",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/ws": "^8.5.13",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "electron": "^33.3.1",
+    "esbuild": "^0.24.2",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

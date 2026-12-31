@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LiveSub Local</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="header">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <span>LiveSub Local</span>
+        </div>
+        <div id="vram-pill" class="vram-pill">--</div>
+      </header>
+
+      <div class="status-row">
+        <div class="status-left">
+          <span id="status-dot" class="dot offline"></span>
+          <span id="status-text">Đang kiểm tra...</span>
+          <span id="fallback-badge" class="fallback-badge" hidden>Dự phòng NLLB</span>
+        </div>
+        <span id="model-meta" class="model-meta">127.0.0.1:18765</span>
+      </div>
+
+      <div id="error-banner" class="error-banner" hidden></div>
+
+      <button id="autopilot-toggle" class="toggle-btn active" type="button">
+        <span class="toggle-dot"></span>
+        <span id="autopilot-label">Dịch Tự Động: BẬT</span>
+      </button>
+
+      <div class="fields">
+        <label class="field">
+          <span>Ngôn ngữ gốc</span>
+          <select id="source-lang">
+            <option value="auto">Tự động</option>
+            <option value="en">Tiếng Anh (EN)</option>
+            <option value="zh">Tiếng Trung (ZH)</option>
+            <option value="ja">Tiếng Nhật (JA)</option>
+            <option value="ko">Tiếng Hàn (KO)</option>
+            <option value="ru">Tiếng Nga (RU)</option>
+            <option value="fr">Tiếng Pháp (FR)</option>
+            <option value="de">Tiếng Đức (DE)</option>
+            <option value="es">Tiếng Tây Ban Nha (ES)</option>
+            <option value="th">Tiếng Thái (TH)</option>
+            <option value="id">Tiếng Indonesia (ID)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Dịch ngược tới</span>
+          <select id="reverse-target-lang">
+            <option value="auto">Tự động theo trang</option>
+            <option value="zh">Tiếng Trung (ZH)</option>
+            <option value="en">Tiếng Anh (EN)</option>
+            <option value="ja">Tiếng Nhật (JA)</option>
+            <option value="vi">Tiếng Việt (VI)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Văn phong dịch</span>
+          <select id="tamkun-style">
+            <option value="auto">Tự động</option>
+            <option value="manga_jp">Manga Nhật</option>
+            <option value="manhua_hanviet">Manhua Hán-Việt</option>
+            <option value="cinema_casual">Phim / Livestream</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Xóa chữ manga</span>
+          <select id="inpaint-mode">
+            <option value="smart_hybrid">Smart Hybrid</option>
+            <option value="full_lama">Full LaMa</option>
+            <option value="fast_fill">Fast Fill</option>
+          </select>
+        </label>
+
+        <label class="check-row">
+          <span>Đọc song ngữ trên web</span>
+          <input id="web-bilingual-toggle" type="checkbox" />
+        </label>
+
+        <label class="check-row">
+          <span>Song ngữ phụ đề video</span>
+          <input id="bilingual-toggle" type="checkbox" />
+        </label>
+
+        <label class="check-row">
+          <span>
+            Slang / Không kiểm duyệt
+            <span id="slang-badge" class="slang-badge on">BẬT</span>
+          </span>
+          <input id="uncensored-slang-toggle" type="checkbox" />
+        </label>
+      </div>
+
+      <footer class="footer">
+        <div id="tab-summary" class="tab-summary">Đang theo dõi trang hiện tại</div>
+        <button id="rescan-btn" class="rescan-btn" type="button">Quét lại</button>
+      </footer>
+      <div class="hint">
+        Giữ <strong>Alt</strong> xem gốc · <strong>Alt+Enter</strong> dịch ngược ô nhập
+      </div>
+    </div>
+    <script type="module" src="dist/popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "active_profile": "default",
+  "profiles": {
+    "default": [
+      {
+        "source": "师兄",
+        "target": "sư huynh",
+        "note": "xưng hô tu tiên"
+      },
+      {
+        "source": "师弟",
+        "target": "sư đệ",
+        "note": "xưng hô tu tiên"
+      },
+      {
+        "source": "师姐",
+        "target": "sư tỷ",
+        "note": "xưng hô tu tiên"
+      },
+      {
+        "source": "师妹",
+        "target": "sư muội",
+        "note": "xưng hô tu tiên"
+      },
+      {
+        "source": "前辈",
+        "target": "tiền bối",
+        "note": "kính xưng"
+      }
+    ]
+  }
+}
